@@ -1,0 +1,15 @@
+[2026-12-03T21:40:46.033006]	event=initing_units	params=None
+[2026-12-03T21:40:46.034621]	event=updating_units	params=None
+[2026-12-03T21:40:46.035251]	event=initing_groups	params=None
+[2026-12-03T21:40:46.035737]	event=updating_groups	params=None
+[2026-12-03T21:40:46.036064]	event=initing_company	params=None
+[2026-12-03T21:40:46.036386]	event=updating_company	params=None
+[2026-12-03T21:40:46.036647]	event=initing_nomenclature	params=None
+[2026-12-03T21:40:46.037119]	event=updating_nomenclature	params=None
+[2026-12-03T21:40:46.037595]	event=initing_warehouses	params=None
+[2026-12-03T21:40:46.038127]	event=updating_warehouses	params=None
+[2026-12-03T21:40:46.039024]	event=initing_tech_map	params=None
+[2026-12-03T21:40:46.039833]	event=initing_transaction	params=None
+[2026-12-03T21:40:46.047042]	event=web_POST_/api/domain	params={"__class__": "group_nomenclature_model", "id": "obs_test_group_001", "name": "observer_test_group"}
+[2026-12-03T21:40:46.049863]	event=adding_group_nomenclature_model_into_storage	params={"id": "obs_test_group_001", "name": "observer_test_group"}
+[2026-12-03T21:40:46.051239]	event=posting_group_nomenclature_model	params={"id": "obs_test_group_001", "name": "observer_test_group"}

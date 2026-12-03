@@ -1,0 +1,25 @@
+[2026-12-03T21:40:46.131795]	event=initing_units	params=None
+[2026-12-03T21:40:46.132793]	event=updating_units	params=None
+[2026-12-03T21:40:46.133778]	event=initing_groups	params=None
+[2026-12-03T21:40:46.134321]	event=updating_groups	params=None
+[2026-12-03T21:40:46.134714]	event=initing_company	params=None
+[2026-12-03T21:40:46.135226]	event=updating_company	params=None
+[2026-12-03T21:40:46.135561]	event=initing_nomenclature	params=None
+[2026-12-03T21:40:46.135963]	event=updating_nomenclature	params=None
+[2026-12-03T21:40:46.136214]	event=initing_warehouses	params=None
+[2026-12-03T21:40:46.137341]	event=updating_warehouses	params=None
+[2026-12-03T21:40:46.137687]	event=initing_tech_map	params=None
+[2026-12-03T21:40:46.138311]	event=initing_transaction	params=None
+[2026-12-03T21:40:46.138994]	event=removing_nomenclature_model_from_storage	params={"__class__": "model_cleanup_dto", "id": "87427d338f234509b4524f0dbcb759e7", "name": "flour"}
+[2026-12-03T21:40:46.139503]	event=deleting_nomenclature_87427d338f234509b4524f0dbcb759e7	params={"__class__": "model_cleanup_dto", "id": "87427d338f234509b4524f0dbcb759e7", "name": "flour"}
+[2026-12-03T21:40:46.140061]	event=cleanup_recipe_French_baguette	params={"__class__": "recipe_cleanup_dto", "tech_map_name": "French baguette", "removed_nomenclature_id": "87427d338f234509b4524f0dbcb759e7", "removed_lines": 1, "removed_nomenclature_name": "flour"}
+[2026-12-03T21:40:46.211380]	event=load_settings	params={"file": "settings.json"}
+[2026-12-03T21:40:46.215515]	event=change_settings	params={"settings": "loaded"}
+[2026-12-03T21:40:46.218651]	event=load_settings	params={"file": "settings.json"}
+[2026-12-03T21:40:46.222839]	event=change_settings	params={"settings": "loaded"}
+[2026-12-03T21:40:46.225576]	event=load_settings	params={"file": "settings.json"}
+[2026-12-03T21:40:46.228652]	event=change_settings	params={"settings": "loaded"}
+[2026-12-03T21:40:46.230244]	event=load_settings	params={"file": "settings.json"}
+[2026-12-03T21:40:46.235751]	event=change_settings	params={"settings": "loaded"}
+[2026-12-03T21:40:46.238302]	event=load_settings	params={"file": "settings.json"}
+[2026-12-03T21:40:46.241654]	event=change_settings	params={"settings": "loaded"}

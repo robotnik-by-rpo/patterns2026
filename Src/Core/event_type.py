@@ -124,3 +124,10 @@ class event_type:
     def update_transactions() -> str:
         return "updating_transactions"
     
+    @staticmethod
+    def delete_nomenclature(nomenclature_id: str) -> str:
+        return f"deleting_nomenclature_{nomenclature_id.strip().replace(" ", "_")}"
+
+    @staticmethod
+    def cleanup_recipe(recipe_name: str) -> str:
+        return f"cleanup_recipe_{recipe_name.strip().replace(" ", "_")}"

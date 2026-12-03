@@ -8,6 +8,7 @@ from Src.Models.technical_map_model import technical_map_model
 from Src.Core.exception import arguments_exception, not_exist_exception, operation_exception
 from Src.Core.event_type import event_type
 from Src.Logics.observer import observer
+from Src.Dtos.model_cleanup_dto import model_cleanup_dto
 
 """
 Class factory for interaction with the storage
@@ -96,15 +97,23 @@ class domain_factory:
     def dispatch_remove(self, target: any) -> None:
         """Method for removing domain"""
         type_target = type(target).__name__
-        if self.__mapping_remove.get(type_target, False):
-            if self.__mapping_remove[type_target](target):
-                observer.create(event_type.remove_domain_storage(type_target),
-                                {"id":target.id, "name": target.name})
-                return
-            
-        raise not_exist_exception(
-            "domain", f"cannot find container for {target.name!r}"
+        handler = self.__mapping_remove.get(type_target)
+        if handler is None:
+            raise not_exist_exception("domain", f"cannot find container for {getattr(target, 'name', target)!r}")
+
+        if not handler(target):
+            raise not_exist_exception("domain", f"cannot find container for {getattr(target, 'name', target)!r}")
+
+        observer.create(
+            event_type.remove_domain_storage(type_target),
+            model_cleanup_dto(target.id, getattr(target, "name", "")),
         )
+
+        if type_target == "nomenclature_model":
+            observer.create(
+                event_type.delete_nomenclature(target.id),
+                model_cleanup_dto(target.id, target.name),
+            )
 
     def __add_nomenclature(self, obj: nomenclature_model) -> None:
         """Method for adding nomenclature"""

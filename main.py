@@ -5,9 +5,11 @@ from Src.Logics.settings_manager import setting_manager
 from Src.API.router import server_API
 import uvicorn
 from Src.Logics.logger_observer import logger_observer
+from Src.Logics.recipe_cleanup import recipe_cleaner
 
 app = FastAPI()
-logger_observer("app.log")
+logger_observer("Logs/app/app.log")
+recipe_cleaner()
 setting_manager().load("settings.json") 
 store = storage_manager()
 server = server_API()

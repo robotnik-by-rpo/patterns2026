@@ -9,7 +9,7 @@ from starlette.testclient import TestClient
 from Src.API.router import server_API
 
 
-LOG_FILE = "test_observer.log"
+LOG_FILE = "Logs/tests/test_observer.log"
 
 
 def _reset_observer_and_log():
