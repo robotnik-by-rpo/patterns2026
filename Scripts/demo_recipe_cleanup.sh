@@ -7,6 +7,7 @@ NOMENCLATURE_ID="flour"
 OUT_FILE="report.md"
 
 
+
 BEFORE=$(curl -s -X GET "$BASE_URL/api/domain/storage_manager" -H "Accept: application/json")
 CLEAN=$(curl -s -w "\n%{http_code}\n" -X DELETE "$BASE_URL/api/domain/${NOMENCLATURE_ID}?force=true")
 AFTER=$(curl -s -X GET "$BASE_URL/api/domain/storage_manager" -H "Accept: application/json")
